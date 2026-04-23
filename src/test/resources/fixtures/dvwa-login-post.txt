@@ -1,0 +1,9 @@
+POST /login.php HTTP/1.1
+Host: 127.0.0.1:4280
+User-Agent: Mozilla/5.0
+Content-Type: application/x-www-form-urlencoded
+Content-Length: 54
+Cookie: PHPSESSID=abcdef0123456789; security=low
+Connection: close
+
+username=admin&password=badpass&Login=Login&user_token=xx

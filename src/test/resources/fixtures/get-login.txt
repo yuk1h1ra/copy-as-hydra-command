@@ -1,0 +1,5 @@
+GET /login?username=admin&password=guess&redirect=%2Fhome HTTP/1.1
+Host: example.com
+User-Agent: Mozilla/5.0
+Connection: close
+
